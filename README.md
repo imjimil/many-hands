@@ -1,5 +1,7 @@
 # Many Hands
 
+**[Play it: manyhandsclock.vercel.app](https://manyhandsclock.vercel.app/)**
+
 ![All twelve clocks showing 10:48](docs/all-twelve.jpg)
 
 Twelve clocks that work for a living. Each one tells the real time in a different material, and each one can be messed with: slurp it, pet it, pop it, blow it out.
