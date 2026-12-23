@@ -1,5 +1,7 @@
 # Many Hands
 
+![All twelve clocks showing 10:48](docs/all-twelve.jpg)
+
 Twelve clocks that work for a living. Each one tells the real time in a different material, and each one can be messed with: slurp it, pet it, pop it, blow it out.
 
 There is one clock for each hour on the dial. A visitor arriving at four gets the flowers; at noon, the birthday cake.
@@ -33,3 +35,5 @@ Swipe, use the arrow keys, or open the dial to change clock. Sounds are synthesi
 ## Adding a clock
 
 Write `src/clocks/yours.ts` exporting a `Make` (see `src/lib/stage.ts`) and add it to `src/clocks/index.ts`. The first digit is a space for single-digit hours in 12-hour time.
+
+Made by Jimil Prajapati. More at [imjimil.github.io](https://imjimil.github.io).

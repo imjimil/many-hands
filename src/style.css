@@ -34,7 +34,7 @@ body.clean :is(header,#tools,#tag,nav){opacity:0;pointer-events:none}
 #dial[open]{display:grid;place-content:center;justify-items:center;gap:26px;animation:open .55s cubic-bezier(.6,0,.1,1)}
 @keyframes open{from{clip-path:circle(0 at var(--ox) var(--oy))}to{clip-path:circle(150vmax at var(--ox) var(--oy))}}
 #close{position:absolute;top:max(18px,env(safe-area-inset-top));right:24px}
-.face{--r:min(38vw,34vh,340px);--t:calc(var(--r)*.47);position:relative;width:calc(var(--r)*2 + var(--t));height:calc(var(--r)*2 + var(--t))}
+.face{--r:min(38vw,31vh,340px);--t:calc(var(--r)*.47);position:relative;width:calc(var(--r)*2 + var(--t));height:calc(var(--r)*2 + var(--t))}
 .face button{position:absolute;left:50%;top:50%;width:var(--t);height:var(--t);margin:calc(var(--t)/-2);border-radius:50%;background:var(--c) center/cover;translate:calc(sin(var(--a))*var(--r)) calc(cos(var(--a))*var(--r)*-1);transition:scale .4s cubic-bezier(.3,1.700,.5,1),opacity .3s}
 #dial[open] .face button{animation:pop .5s cubic-bezier(.3,1.500,.5,1) backwards;animation-delay:calc(var(--i)*28ms + 120ms)}@keyframes pop{from{scale:0}}
 .face button:is(:hover,:focus-visible,[aria-current=true]){scale:1.16;z-index:1}.face button[aria-current=true]{outline:4px solid var(--ink);outline-offset:3px}
@@ -44,14 +44,15 @@ body.clean :is(header,#tools,#tag,nav){opacity:0;pointer-events:none}
 .mid strong{font-size:clamp(23px,calc(var(--r)*.185),56px);line-height:1;max-width:calc(var(--r)*1.120);text-wrap:balance}.mid span{margin-top:8px;font-size:clamp(14px,calc(var(--r)*.062),19px);max-width:calc(var(--r)*1.050);text-wrap:balance}
 fieldset{border:0;padding:0;display:flex}fieldset label{cursor:pointer}fieldset input{position:absolute;opacity:0}fieldset span:not(.sr){display:grid;place-items:center;min-height:46px;padding:0 20px;font-weight:600;border-radius:4px}
 fieldset input:checked+span{background:var(--ink);color:var(--paper)}fieldset input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+.by{font-size:15px;text-align:center;text-wrap:balance}.by a{display:inline-block;padding:12px 0;margin:-12px 0;color:inherit;font-weight:700;text-underline-offset:3px}
 
 @media (max-width:760px),(max-height:640px){
   header{left:20px;top:max(18px,env(safe-area-inset-top))}h1{font-size:26px}header p{font-size:14px}#tools{right:10px;top:max(9px,env(safe-area-inset-top))}
   .string{transform:scale(.6);transform-origin:34px 92px}h2{font-size:27px}.line{font-size:15px;margin-top:4px}.card{padding:15px 16px 15px 58px;column-gap:12px}#act{font-size:17px;min-height:52px;padding:0 16px;max-width:112px}
 }
 @media (max-width:760px){#tag{left:14px;right:14px;width:auto;bottom:calc(100px + env(safe-area-inset-bottom))}nav{left:0;right:0;justify-content:center;gap:16px;bottom:calc(10px + env(safe-area-inset-bottom))}#open{width:76px;height:76px}#open svg{width:58px}.face{--r:min(36vw,32vh)}}
-@media (max-width:350px){.line{font-size:14px}h2{font-size:22px}.card{padding-left:52px}#act{font-size:16px;padding:0 12px}}
-@media (max-height:640px){.line,header p{display:none}#tag{width:auto;right:auto;bottom:22px}nav{bottom:14px;gap:4px}#open{width:68px;height:68px}#open svg{width:54px}.card{column-gap:20px;padding-block:12px}#act{max-width:none}
-  #dial[open]{grid-auto-flow:column;align-items:center}fieldset{flex-direction:column}.face{--r:min(38vw,38vh)}}
+@media (max-width:350px){.by{font-size:14px;max-width:200px}.line{font-size:14px}h2{font-size:22px}.card{padding-left:52px}#act{font-size:16px;padding:0 12px}}
+@media (max-height:640px){.line,header p{display:none}#tag{width:auto;right:auto;bottom:22px}nav{bottom:14px;gap:4px}#open{width:68px;height:68px}#open svg{width:54px}.card{column-gap:20px;padding-block:12px}#act{max-width:none}}
+@media (max-height:640px) and (min-width:560px){#dial[open]{grid-auto-flow:column;align-items:center}fieldset{flex-direction:column}.by{position:absolute;right:24px;bottom:20px;max-width:180px;text-align:right}.face{--r:min(38vw,38vh)}}
 @media (max-height:640px) and (max-width:760px){#tag{left:14px;bottom:calc(92px + env(safe-area-inset-bottom))}}
 @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
