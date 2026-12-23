@@ -2,7 +2,7 @@
 
 **A shop of clocks that work for a living.** Every clock makes the real time out of something you want to touch, and you can wreck it. It always puts itself right.
 
-Status: mockups done, waiting for approval. Nothing in `mockups/` is final code.
+Status: approved 23 Dec 2026 and expanded to twelve clocks (section 9). Where section 9 differs from an earlier section, section 9 wins. Nothing in `mockups/` is final code.
 
 ## 1. Why this idea
 
@@ -102,3 +102,32 @@ Each step ends with something you can open, and with phone and desktop screensho
 - **I cannot judge sound by ear.** You approve every sound.
 - **Knitting is the heaviest clock** (about 1,900 stitches in the desktop mockup). If phones struggle, use fewer, chunkier stitches.
 - **It could become a gallery of gimmicks.** The defence is rule 2 and stopping at three until they are excellent.
+
+## 9. Expansion: twelve clocks, one for each hour
+
+You asked for a wide choice. Twelve clocks sit on a dial, so **the menu is itself a clock face**. Arrive at 4 and you meet the four o'clock flowers. Each hour has a reason for its clock.
+
+| Hour | Clock | Material and world | Verb | How it makes a new minute |
+|---|---|---|---|---|
+| 1 | **Al Dente** | noodles in dark broth, tomato red table | Stir it | strands slither into the next digit |
+| 2 | **Cat Nap** | four furry cats on lilac | Pet one | a cat gets up, re-curls into the new number |
+| 3 | **Set Time** | raspberry jelly on plates, mint | Poke it | melts flat, a fresh one plops out of the mould |
+| 4 | **Four O'Clocks** | a meadow at dawn, peach | Pick them | old blooms fold, new ones open |
+| 5 | **Rush Hour** | hundreds of commuters on yellow | Scatter them | the crowd runs to new places |
+| 6 | **Knock-On** | dominoes on teal | Push one | the run falls, then stands up as the new time |
+| 7 | **Loose Ends** | wool on green | Pull it | unpicks and re-knits |
+| 8 | **Toast O'Clock** | toast on blue | Bite it | pops up burnt to order |
+| 9 | **Office Hours** | a wall of sticky notes on grey | Rustle them | wrong notes drop off, new ones slap on |
+| 10 | **Pins & Needles** | a chrome pin toy on ultramarine | Press it | thousands of pins slide |
+| 11 | **Hot Air** | foil balloons on pink | Pop one | one whizzes off, another inflates |
+| 12 | **Make a Wish** | birthday cake in the dark | Blow them out | a candle sinks, a new one rises and lights |
+
+**Kept different on purpose:** hard, soft, wet, furry, alive, paper, metal, fire. Four camera angles. Twelve backdrops with no two alike. One dark set, so the midnight clock feels like an event.
+
+**Rejected:** neon tubes, split-flap boards, glass blobs, particle clouds and holograms. All are what a generic generator would hand you.
+
+**Shared pieces (built once):** stage and light, digit shapes (font outline, stroke path, stitch grid), flying bits, sound, tag, dial. **Each clock is loaded only when needed**, and at most four are kept in memory.
+
+**Swiping** changes the clock only when you start on empty backdrop. Touching the clock always plays with the clock. Arrow buttons and keys always work.
+
+**Order:** stage, then the three approved clocks, then nine new ones, each checked by eye on phone and desktop, then dial, then full checks.

@@ -1,1 +1,25 @@
-{"name":"many-hands","private":true,"type":"module","scripts":{"mockups":"vite mockups --port 5210 --strictPort"},"dependencies":{"@fontsource-variable/instrument-sans":"^5.3.1","@fontsource/bagel-fat-one":"^5.3.1","three":"^0.188.0"},"devDependencies":{"playwright":"^1.66.1","vite":"^8.4.5"}}
+{
+  "name": "many-hands",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5211 --strictPort",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 5212 --strictPort",
+    "test": "node --test test/*.test.ts",
+    "mockups": "vite mockups --port 5210 --strictPort"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource/bagel-fat-one": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource/nanum-pen-script": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

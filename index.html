@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Many Hands</title>
+<meta name="description" content="Twelve clocks that make the real time out of balloons, wool, toast, cats, dominoes and more. Go on, break one.">
+<meta name="theme-color" content="#ff8fb1"><link rel="icon" href="/icon.svg" type="image/svg+xml"></head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header><h1>Many Hands</h1><p>Twelve clocks that work for a living</p></header>
+<p id="time" class="sr" role="timer"></p>
+<div id="tools">
+  <button id="sound" aria-label="Sound" aria-pressed="true" title="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M3 9v6h4l6 5V4L7 9Z"/><path class="wave" d="M16.500 8.500a5 5 0 0 1 0 7M19 5.500a9 9 0 0 1 0 13"/><path class="mute" d="m16.500 9.500 5 5m0-5-5 5"/></svg></button>
+  <button id="clean" aria-label="Just the clock" title="Just the clock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+</div>
+<section id="tag" aria-live="polite"><svg class="string" viewBox="0 0 90 110" aria-hidden="true"><path d="M34 92C8 70-4 22 24 8s42 22 26 48-20 34-16 36M34 92c6-14 26-26 50-22"/></svg>
+  <div class="card"><i class="hole"></i><h2></h2><p class="line"></p><button id="act"></button></div></section>
+<nav aria-label="Clocks">
+  <button id="prev" aria-label="Previous clock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></button>
+  <button id="open" aria-haspopup="dialog" aria-label="All twelve clocks"><svg viewBox="0 0 64 64" aria-hidden="true"><g id="dots"></g><path id="hand" d="M32 32V15"/><circle class="fill" cx="32" cy="32" r="3.500"/></svg></button>
+  <button id="next" aria-label="Next clock"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+</nav>
+<dialog id="dial" aria-label="Pick a clock">
+  <button id="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  <div class="face"><i class="bighand" aria-hidden="true"></i><div class="mid"><strong></strong><span></span></div></div>
+  <fieldset><legend class="sr">Time format</legend><label><input type="radio" name="fmt" value="12"><span>12 hour</span></label><label><input type="radio" name="fmt" value="24"><span>24 hour</span></label></fieldset>
+</dialog>
+<noscript>These clocks need JavaScript to run.</noscript>
+<script type="module" src="/src/main.ts"></script>
+</body></html>
